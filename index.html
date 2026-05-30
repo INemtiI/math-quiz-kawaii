@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Math Quiz - Kawaii Edition ✨</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="sparkles">✨</div>
+    <div class="sparkles">💖</div>
+    <div class="sparkles">🌸</div>
+    <div class="sparkles">⭐</div>
+    <div class="sparkles">💕</div>
+
+    <audio id="bgMusic" loop>
+        <source src="mixkit-sleepy-cat-135.mp3" type="audio/mpeg">
+    </audio>
+
+    <button class="music-toggle" id="musicToggle" title="Toggle Music">
+        🎵
+    </button>
+
+    <div class="music-info" id="musicInfo">
+        <div class="music-title">Sleepy Cat</div>
+        <div class="music-author">from mixkit</div>
+    </div>
+
+    <div class="container">
+        <div class="language-switcher">
+            <button class="lang-btn active" data-lang="en">English 🇬🇧</button>
+            <button class="lang-btn" data-lang="ru">Русский 🇷🇺</button>
+        </div>
+
+        <header>
+            <h1>✨ <span data-i18n="title">Math Quiz Kawaii</span> ✨</h1>
+            <p class="subtitle" data-i18n="subtitle">Cute math problems to make you smile~</p>
+        </header>
+
+        <div class="stats">
+            <div class="stat-item">
+                <span class="stat-label" data-i18n="score">Score</span>
+                <span class="stat-value" id="score">0</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-label" data-i18n="streak">Streak</span>
+                <span class="stat-value" id="streak">0</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-label" data-i18n="total">Total</span>
+                <span class="stat-value" id="total">0</span>
+            </div>
+        </div>
+
+        <div class="quiz-card">
+            <div class="difficulty-badge" id="difficulty">Medium</div>
+            <div class="question-number"><span data-i18n="question">Question</span> <span id="questionNum">1</span></div>
+            <div class="question-text" id="question">Loading question...</div>
+
+            <div class="button-group">
+                <button class="btn btn-primary" id="solutionBtn" data-i18n="showSolution">Show Solution</button>
+            </div>
+
+            <div class="solution" id="solution"></div>
+
+            <button class="btn btn-secondary" id="nextBtn" style="display: none;" data-i18n="next">Next Question</button>
+        </div>
+
+        <div class="controls">
+            <button class="btn btn-outline" id="skipBtn" data-i18n="skip">Skip Question</button>
+            <button class="btn btn-outline" id="hintBtn" data-i18n="hint">Show Hint</button>
+        </div>
+
+        <div class="hint-box" id="hintBox" style="display: none;"></div>
+    </div>
+
+    <script src="translations.js"></script>
+    <script src="questions.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
